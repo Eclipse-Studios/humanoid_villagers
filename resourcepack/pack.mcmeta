@@ -17,8 +17,8 @@
           "bold": false
         }
       ],
-    "min_format": [97, 1],
-    "max_format": [97, 1],
-    "pack_format": 97
+    "min_format": 104,
+    "max_format": 104,
+    "pack_format": 104
   }
 }
